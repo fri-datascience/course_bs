@@ -1,0 +1,929 @@
+"unit","year","population","killed"
+"Ajdovščina",2009,24181,0
+"Ajdovščina",2010,24194,1
+"Ajdovščina",2011,24458,3
+"Ajdovščina",2012,24593,0
+"Ajdovščina",2013,24593,1
+"Ajdovščina",2014,24504,3
+"Ajdovščina",2015,24630,2
+"Ajdovščina",2016,24661,4
+"Ajdovščina",2017,24792,3
+"Ajdovščina",2018,24747,3
+"Ajdovščina",2019,24998,1
+"Ajdovščina",2020,25434,1
+"Ajdovščina",2021,25505,2
+"Ajdovščina",2022,25517,0
+"Ajdovščina",2023,25770,0
+"Ajdovščina",2024,25792,0
+"Brežice",2009,24328,1
+"Brežice",2010,24302,1
+"Brežice",2011,24354,1
+"Brežice",2012,24301,0
+"Brežice",2013,24311,6
+"Brežice",2014,24230,1
+"Brežice",2015,24225,1
+"Brežice",2016,24216,3
+"Brežice",2017,24143,4
+"Brežice",2018,24089,1
+"Brežice",2019,24157,1
+"Brežice",2020,24250,0
+"Brežice",2021,24346,2
+"Brežice",2022,24286,1
+"Brežice",2023,24402,0
+"Brežice",2024,24452,0
+"Celje",2009,63822,9
+"Celje",2010,63693,2
+"Celje",2011,63471,0
+"Celje",2012,63689,3
+"Celje",2013,63760,3
+"Celje",2014,63951,2
+"Celje",2015,63983,3
+"Celje",2016,64421,2
+"Celje",2017,64600,3
+"Celje",2018,64888,4
+"Celje",2019,65264,3
+"Celje",2020,64801,0
+"Celje",2021,64628,6
+"Celje",2022,64588,3
+"Celje",2023,65039,3
+"Celje",2024,65558,1
+"Cerknica",2009,16620,1
+"Cerknica",2010,16694,0
+"Cerknica",2011,16798,2
+"Cerknica",2012,16827,1
+"Cerknica",2013,16780,3
+"Cerknica",2014,16767,1
+"Cerknica",2015,16804,0
+"Cerknica",2016,16866,1
+"Cerknica",2017,16861,2
+"Cerknica",2018,16770,0
+"Cerknica",2019,16989,0
+"Cerknica",2020,17041,0
+"Cerknica",2021,16982,0
+"Cerknica",2022,16873,4
+"Cerknica",2023,16916,0
+"Cerknica",2024,16942,1
+"Domžale",2009,54791,7
+"Domžale",2010,55339,7
+"Domžale",2011,55985,10
+"Domžale",2012,56213,1
+"Domžale",2013,56812,2
+"Domžale",2014,57189,4
+"Domžale",2015,57648,2
+"Domžale",2016,58091,2
+"Domžale",2017,58537,3
+"Domžale",2018,58937,1
+"Domžale",2019,59819,2
+"Domžale",2020,60365,0
+"Domžale",2021,60610,3
+"Domžale",2022,61072,1
+"Domžale",2023,62064,1
+"Domžale",2024,62580,2
+"Dravograd",2009,9097,2
+"Dravograd",2010,9069,0
+"Dravograd",2011,9046,0
+"Dravograd",2012,9056,2
+"Dravograd",2013,8934,0
+"Dravograd",2014,8888,2
+"Dravograd",2015,8879,0
+"Dravograd",2016,8932,1
+"Dravograd",2017,8857,2
+"Dravograd",2018,8787,0
+"Dravograd",2019,8849,1
+"Dravograd",2020,8891,1
+"Dravograd",2021,8849,1
+"Dravograd",2022,8852,0
+"Dravograd",2023,8852,2
+"Dravograd",2024,8788,0
+"Gornja Radgona",2009,20375,1
+"Gornja Radgona",2010,20371,4
+"Gornja Radgona",2011,20397,0
+"Gornja Radgona",2012,20346,1
+"Gornja Radgona",2013,20250,1
+"Gornja Radgona",2014,20243,1
+"Gornja Radgona",2015,20135,1
+"Gornja Radgona",2016,20034,0
+"Gornja Radgona",2017,19989,2
+"Gornja Radgona",2018,19890,0
+"Gornja Radgona",2019,19828,0
+"Gornja Radgona",2020,19901,1
+"Gornja Radgona",2021,19956,0
+"Gornja Radgona",2022,19977,0
+"Gornja Radgona",2023,19983,1
+"Gornja Radgona",2024,19970,0
+"Grosuplje",2009,37604,2
+"Grosuplje",2010,38156,5
+"Grosuplje",2011,38684,1
+"Grosuplje",2012,39161,3
+"Grosuplje",2013,39423,2
+"Grosuplje",2014,39681,3
+"Grosuplje",2015,39873,4
+"Grosuplje",2016,40127,2
+"Grosuplje",2017,40634,1
+"Grosuplje",2018,41081,1
+"Grosuplje",2019,41748,0
+"Grosuplje",2020,42289,2
+"Grosuplje",2021,42492,1
+"Grosuplje",2022,42705,1
+"Grosuplje",2023,43444,3
+"Grosuplje",2024,43860,0
+"Hrastnik",2009,10120,0
+"Hrastnik",2010,10031,0
+"Hrastnik",2011,9959,0
+"Hrastnik",2012,9833,2
+"Hrastnik",2013,9647,1
+"Hrastnik",2014,9499,0
+"Hrastnik",2015,9350,0
+"Hrastnik",2016,9314,0
+"Hrastnik",2017,9210,1
+"Hrastnik",2018,9191,0
+"Hrastnik",2019,9140,1
+"Hrastnik",2020,9139,0
+"Hrastnik",2021,8980,0
+"Hrastnik",2022,8961,0
+"Hrastnik",2023,8950,1
+"Hrastnik",2024,8871,0
+"Idrija",2009,16680,0
+"Idrija",2010,16718,3
+"Idrija",2011,16752,0
+"Idrija",2012,16759,0
+"Idrija",2013,16776,1
+"Idrija",2014,16665,1
+"Idrija",2015,16606,3
+"Idrija",2016,16508,0
+"Idrija",2017,16390,1
+"Idrija",2018,16314,1
+"Idrija",2019,16374,0
+"Idrija",2020,16381,0
+"Idrija",2021,16265,0
+"Idrija",2022,16289,0
+"Idrija",2023,16206,2
+"Idrija",2024,16160,1
+"Ilirska Bistrica",2009,13936,1
+"Ilirska Bistrica",2010,13923,2
+"Ilirska Bistrica",2011,13939,1
+"Ilirska Bistrica",2012,13846,1
+"Ilirska Bistrica",2013,13863,2
+"Ilirska Bistrica",2014,13777,0
+"Ilirska Bistrica",2015,13667,2
+"Ilirska Bistrica",2016,13523,1
+"Ilirska Bistrica",2017,13431,3
+"Ilirska Bistrica",2018,13313,1
+"Ilirska Bistrica",2019,13290,2
+"Ilirska Bistrica",2020,13337,0
+"Ilirska Bistrica",2021,13354,1
+"Ilirska Bistrica",2022,13352,0
+"Ilirska Bistrica",2023,13356,1
+"Ilirska Bistrica",2024,13292,1
+"Izola",2009,16035,1
+"Izola",2010,15867,0
+"Izola",2011,15906,0
+"Izola",2012,15951,1
+"Izola",2013,15884,0
+"Izola",2014,15813,2
+"Izola",2015,15881,0
+"Izola",2016,15920,1
+"Izola",2017,16009,0
+"Izola",2018,16099,0
+"Izola",2019,16367,0
+"Izola",2020,16589,1
+"Izola",2021,16717,0
+"Izola",2022,16489,2
+"Izola",2023,16429,0
+"Izola",2024,16478,0
+"Jesenice",2009,31371,6
+"Jesenice",2010,31271,1
+"Jesenice",2011,31252,4
+"Jesenice",2012,31195,2
+"Jesenice",2013,31000,4
+"Jesenice",2014,30836,4
+"Jesenice",2015,30641,1
+"Jesenice",2016,30362,0
+"Jesenice",2017,30347,2
+"Jesenice",2018,30437,1
+"Jesenice",2019,30758,3
+"Jesenice",2020,31534,2
+"Jesenice",2021,34101,3
+"Jesenice",2022,33317,1
+"Jesenice",2023,31676,0
+"Jesenice",2024,31592,1
+"Kamnik",2009,34077,1
+"Kamnik",2010,34388,2
+"Kamnik",2011,34634,1
+"Kamnik",2012,34971,0
+"Kamnik",2013,35092,0
+"Kamnik",2014,35326,5
+"Kamnik",2015,35349,0
+"Kamnik",2016,35440,2
+"Kamnik",2017,35568,0
+"Kamnik",2018,35751,1
+"Kamnik",2019,36192,0
+"Kamnik",2020,36355,1
+"Kamnik",2021,36422,1
+"Kamnik",2022,36398,1
+"Kamnik",2023,36777,3
+"Kamnik",2024,36801,1
+"Koper",2009,51915,4
+"Koper",2010,52548,4
+"Koper",2011,52811,3
+"Koper",2012,53155,2
+"Koper",2013,53637,2
+"Koper",2014,54287,6
+"Koper",2015,54290,4
+"Koper",2016,54367,5
+"Koper",2017,54846,0
+"Koper",2018,55044,1
+"Koper",2019,55755,3
+"Koper",2020,56026,3
+"Koper",2021,56689,4
+"Koper",2022,56851,3
+"Koper",2023,57283,3
+"Koper",2024,57637,5
+"Kočevje",2009,17734,3
+"Kočevje",2010,17614,4
+"Kočevje",2011,17549,0
+"Kočevje",2012,17492,0
+"Kočevje",2013,17339,0
+"Kočevje",2014,17102,0
+"Kočevje",2015,17092,1
+"Kočevje",2016,16974,0
+"Kočevje",2017,16828,0
+"Kočevje",2018,16694,1
+"Kočevje",2019,16697,1
+"Kočevje",2020,16723,1
+"Kočevje",2021,16633,4
+"Kočevje",2022,16637,1
+"Kočevje",2023,16606,0
+"Kočevje",2024,16584,0
+"Kranj",2009,79166,4
+"Kranj",2010,79848,8
+"Kranj",2011,80315,7
+"Kranj",2012,80663,5
+"Kranj",2013,80839,4
+"Kranj",2014,81135,4
+"Kranj",2015,81559,5
+"Kranj",2016,81718,1
+"Kranj",2017,81799,5
+"Kranj",2018,81640,1
+"Kranj",2019,82917,2
+"Kranj",2020,83564,4
+"Kranj",2021,83345,3
+"Kranj",2022,83642,7
+"Kranj",2023,83798,4
+"Kranj",2024,83924,2
+"Krško",2009,28118,3
+"Krško",2010,28259,4
+"Krško",2011,28172,1
+"Krško",2012,28402,3
+"Krško",2013,28463,4
+"Krško",2014,28260,0
+"Krško",2015,28276,0
+"Krško",2016,28362,3
+"Krško",2017,28243,3
+"Krško",2018,28275,2
+"Krško",2019,28562,1
+"Krško",2020,28521,0
+"Krško",2021,28218,1
+"Krško",2022,28355,2
+"Krško",2023,28455,3
+"Krško",2024,28515,0
+"Laško",2009,18222,2
+"Laško",2010,18069,1
+"Laško",2011,17997,2
+"Laško",2012,17907,2
+"Laško",2013,17772,2
+"Laško",2014,17594,1
+"Laško",2015,17564,1
+"Laško",2016,17440,2
+"Laško",2017,17332,2
+"Laško",2018,17230,1
+"Laško",2019,17192,2
+"Laško",2020,17227,0
+"Laško",2021,17206,0
+"Laško",2022,17183,0
+"Laško",2023,17139,2
+"Laško",2024,17118,0
+"Lenart",2009,19007,2
+"Lenart",2010,19109,0
+"Lenart",2011,19161,1
+"Lenart",2012,19171,3
+"Lenart",2013,19099,3
+"Lenart",2014,19200,0
+"Lenart",2015,19192,2
+"Lenart",2016,19284,0
+"Lenart",2017,19285,2
+"Lenart",2018,19338,1
+"Lenart",2019,19570,3
+"Lenart",2020,19868,1
+"Lenart",2021,19970,1
+"Lenart",2022,20094,1
+"Lenart",2023,20269,2
+"Lenart",2024,20391,3
+"Lendava",2009,23809,0
+"Lendava",2010,23744,0
+"Lendava",2011,23666,0
+"Lendava",2012,23397,2
+"Lendava",2013,23000,0
+"Lendava",2014,22873,0
+"Lendava",2015,22769,1
+"Lendava",2016,22678,1
+"Lendava",2017,22520,2
+"Lendava",2018,22464,2
+"Lendava",2019,22480,0
+"Lendava",2020,22496,2
+"Lendava",2021,22385,4
+"Lendava",2022,22204,0
+"Lendava",2023,22053,0
+"Lendava",2024,21948,1
+"Litija",2009,20237,0
+"Litija",2010,20441,0
+"Litija",2011,20595,1
+"Litija",2012,20690,4
+"Litija",2013,20772,3
+"Litija",2014,20744,0
+"Litija",2015,20821,1
+"Litija",2016,20981,4
+"Litija",2017,21111,3
+"Litija",2018,21149,1
+"Litija",2019,21293,1
+"Litija",2020,21511,0
+"Litija",2021,21613,0
+"Litija",2022,21719,1
+"Litija",2023,21832,1
+"Litija",2024,21886,4
+"Ljubljana",2009,343463,21
+"Ljubljana",2010,346582,15
+"Ljubljana",2011,347583,19
+"Ljubljana",2012,348993,14
+"Ljubljana",2013,352320,12
+"Ljubljana",2014,356590,9
+"Ljubljana",2015,358301,14
+"Ljubljana",2016,359949,13
+"Ljubljana",2017,360870,13
+"Ljubljana",2018,363167,8
+"Ljubljana",2019,368713,10
+"Ljubljana",2020,369460,9
+"Ljubljana",2021,369365,7
+"Ljubljana",2022,369753,8
+"Ljubljana",2023,374419,10
+"Ljubljana",2024,375719,5
+"Ljutomer",2009,18266,1
+"Ljutomer",2010,18221,1
+"Ljutomer",2011,18194,0
+"Ljutomer",2012,18138,1
+"Ljutomer",2013,17995,2
+"Ljutomer",2014,17870,0
+"Ljutomer",2015,17761,0
+"Ljutomer",2016,17663,0
+"Ljutomer",2017,17554,0
+"Ljutomer",2018,17473,1
+"Ljutomer",2019,17369,0
+"Ljutomer",2020,17415,2
+"Ljutomer",2021,17342,1
+"Ljutomer",2022,17252,1
+"Ljutomer",2023,17197,1
+"Ljutomer",2024,17144,1
+"Logatec",2009,12956,1
+"Logatec",2010,13180,3
+"Logatec",2011,13291,1
+"Logatec",2012,13575,1
+"Logatec",2013,13689,1
+"Logatec",2014,13752,1
+"Logatec",2015,13762,5
+"Logatec",2016,13815,1
+"Logatec",2017,13919,0
+"Logatec",2018,14048,0
+"Logatec",2019,14232,1
+"Logatec",2020,14514,2
+"Logatec",2021,14694,1
+"Logatec",2022,14756,1
+"Logatec",2023,15020,0
+"Logatec",2024,15018,2
+"Maribor",2009,148385,11
+"Maribor",2010,147787,8
+"Maribor",2011,147569,8
+"Maribor",2012,147658,4
+"Maribor",2013,148066,5
+"Maribor",2014,148902,6
+"Maribor",2015,148710,5
+"Maribor",2016,147739,10
+"Maribor",2017,147720,3
+"Maribor",2018,148215,6
+"Maribor",2019,150616,5
+"Maribor",2020,151134,7
+"Maribor",2021,151909,2
+"Maribor",2022,151958,3
+"Maribor",2023,153069,5
+"Maribor",2024,153340,4
+"Metlika",2009,8453,0
+"Metlika",2010,8424,0
+"Metlika",2011,8414,0
+"Metlika",2012,8386,1
+"Metlika",2013,8394,0
+"Metlika",2014,8395,0
+"Metlika",2015,8395,1
+"Metlika",2016,8354,2
+"Metlika",2017,8355,1
+"Metlika",2018,8345,0
+"Metlika",2019,8397,0
+"Metlika",2020,8458,0
+"Metlika",2021,8446,0
+"Metlika",2022,8484,0
+"Metlika",2023,8468,0
+"Metlika",2024,8506,0
+"Mozirje",2009,16321,3
+"Mozirje",2010,16402,3
+"Mozirje",2011,16350,2
+"Mozirje",2012,16390,1
+"Mozirje",2013,16323,1
+"Mozirje",2014,16272,1
+"Mozirje",2015,16097,3
+"Mozirje",2016,16110,0
+"Mozirje",2017,16045,1
+"Mozirje",2018,16085,1
+"Mozirje",2019,16096,1
+"Mozirje",2020,16257,2
+"Mozirje",2021,16306,1
+"Mozirje",2022,16459,2
+"Mozirje",2023,16589,0
+"Mozirje",2024,16563,0
+"Murska Sobota",2009,57241,4
+"Murska Sobota",2010,57013,5
+"Murska Sobota",2011,56889,3
+"Murska Sobota",2012,56692,5
+"Murska Sobota",2013,56430,6
+"Murska Sobota",2014,56019,4
+"Murska Sobota",2015,55769,1
+"Murska Sobota",2016,55443,6
+"Murska Sobota",2017,55241,1
+"Murska Sobota",2018,54822,1
+"Murska Sobota",2019,54719,1
+"Murska Sobota",2020,54585,1
+"Murska Sobota",2021,54857,4
+"Murska Sobota",2022,54730,2
+"Murska Sobota",2023,54729,4
+"Murska Sobota",2024,54489,3
+"Nova Gorica",2009,59097,7
+"Nova Gorica",2010,59074,1
+"Nova Gorica",2011,58942,6
+"Nova Gorica",2012,58830,9
+"Nova Gorica",2013,58700,2
+"Nova Gorica",2014,58452,4
+"Nova Gorica",2015,58351,4
+"Nova Gorica",2016,58301,5
+"Nova Gorica",2017,58131,2
+"Nova Gorica",2018,58035,2
+"Nova Gorica",2019,58453,3
+"Nova Gorica",2020,58371,1
+"Nova Gorica",2021,58352,6
+"Nova Gorica",2022,58338,1
+"Nova Gorica",2023,58424,2
+"Nova Gorica",2024,58352,4
+"Novo mesto",2009,62844,10
+"Novo mesto",2010,63344,5
+"Novo mesto",2011,63489,6
+"Novo mesto",2012,63762,5
+"Novo mesto",2013,63794,3
+"Novo mesto",2014,63779,4
+"Novo mesto",2015,63884,3
+"Novo mesto",2016,64185,4
+"Novo mesto",2017,64348,2
+"Novo mesto",2018,64825,8
+"Novo mesto",2019,65617,5
+"Novo mesto",2020,66119,6
+"Novo mesto",2021,66116,5
+"Novo mesto",2022,66561,3
+"Novo mesto",2023,67287,2
+"Novo mesto",2024,67918,3
+"Ormož",2009,16899,1
+"Ormož",2010,16907,0
+"Ormož",2011,16849,1
+"Ormož",2012,16786,0
+"Ormož",2013,16686,0
+"Ormož",2014,16560,2
+"Ormož",2015,16489,1
+"Ormož",2016,16348,1
+"Ormož",2017,16199,0
+"Ormož",2018,16066,0
+"Ormož",2019,15917,0
+"Ormož",2020,15844,1
+"Ormož",2021,15869,2
+"Ormož",2022,15747,0
+"Ormož",2023,15744,0
+"Ormož",2024,15673,0
+"Pesnica",2009,19295,1
+"Pesnica",2010,19312,4
+"Pesnica",2011,19281,5
+"Pesnica",2012,19308,1
+"Pesnica",2013,19361,0
+"Pesnica",2014,19281,4
+"Pesnica",2015,19162,1
+"Pesnica",2016,19151,2
+"Pesnica",2017,19123,4
+"Pesnica",2018,19103,3
+"Pesnica",2019,19039,1
+"Pesnica",2020,19100,0
+"Pesnica",2021,19214,2
+"Pesnica",2022,19337,3
+"Pesnica",2023,19611,2
+"Pesnica",2024,19650,0
+"Piran",2009,17558,0
+"Piran",2010,17814,2
+"Piran",2011,17687,3
+"Piran",2012,17675,1
+"Piran",2013,17799,0
+"Piran",2014,17783,0
+"Piran",2015,17858,1
+"Piran",2016,17823,1
+"Piran",2017,17667,0
+"Piran",2018,17613,1
+"Piran",2019,17692,0
+"Piran",2020,18079,0
+"Piran",2021,18441,2
+"Piran",2022,18259,0
+"Piran",2023,18073,0
+"Piran",2024,18091,0
+"Postojna",2009,21607,4
+"Postojna",2010,21639,1
+"Postojna",2011,21682,4
+"Postojna",2012,21750,4
+"Postojna",2013,21888,3
+"Postojna",2014,21973,5
+"Postojna",2015,22080,3
+"Postojna",2016,22204,1
+"Postojna",2017,22255,3
+"Postojna",2018,22232,3
+"Postojna",2019,22539,4
+"Postojna",2020,22714,1
+"Postojna",2021,22921,2
+"Postojna",2022,23175,2
+"Postojna",2023,23687,1
+"Postojna",2024,23833,1
+"Ptuj",2009,69353,5
+"Ptuj",2010,69481,4
+"Ptuj",2011,69399,11
+"Ptuj",2012,69321,4
+"Ptuj",2013,69029,5
+"Ptuj",2014,68493,2
+"Ptuj",2015,68295,7
+"Ptuj",2016,68294,3
+"Ptuj",2017,68478,4
+"Ptuj",2018,68609,7
+"Ptuj",2019,68938,2
+"Ptuj",2020,69454,4
+"Ptuj",2021,69447,11
+"Ptuj",2022,69341,4
+"Ptuj",2023,69701,3
+"Ptuj",2024,70216,4
+"Radlje ob Dravi",2009,16402,0
+"Radlje ob Dravi",2010,16334,1
+"Radlje ob Dravi",2011,16280,3
+"Radlje ob Dravi",2012,16203,2
+"Radlje ob Dravi",2013,16112,3
+"Radlje ob Dravi",2014,16033,0
+"Radlje ob Dravi",2015,15934,3
+"Radlje ob Dravi",2016,15803,2
+"Radlje ob Dravi",2017,15812,1
+"Radlje ob Dravi",2018,15766,1
+"Radlje ob Dravi",2019,15707,2
+"Radlje ob Dravi",2020,15729,0
+"Radlje ob Dravi",2021,15698,1
+"Radlje ob Dravi",2022,15678,0
+"Radlje ob Dravi",2023,15586,0
+"Radlje ob Dravi",2024,15588,2
+"Radovljica",2009,34987,3
+"Radovljica",2010,35166,4
+"Radovljica",2011,35207,2
+"Radovljica",2012,35211,8
+"Radovljica",2013,35098,1
+"Radovljica",2014,35036,1
+"Radovljica",2015,34859,3
+"Radovljica",2016,34776,2
+"Radovljica",2017,34758,0
+"Radovljica",2018,34616,4
+"Radovljica",2019,34768,0
+"Radovljica",2020,35136,1
+"Radovljica",2021,36152,2
+"Radovljica",2022,35765,1
+"Radovljica",2023,35537,3
+"Radovljica",2024,35481,0
+"Ravne na Koroškem",2009,25863,0
+"Ravne na Koroškem",2010,25776,0
+"Ravne na Koroškem",2011,25616,0
+"Ravne na Koroškem",2012,25511,0
+"Ravne na Koroškem",2013,25307,0
+"Ravne na Koroškem",2014,25038,0
+"Ravne na Koroškem",2015,25067,0
+"Ravne na Koroškem",2016,24999,1
+"Ravne na Koroškem",2017,24975,1
+"Ravne na Koroškem",2018,24917,1
+"Ravne na Koroškem",2019,24967,3
+"Ravne na Koroškem",2020,25039,2
+"Ravne na Koroškem",2021,24865,0
+"Ravne na Koroškem",2022,24752,0
+"Ravne na Koroškem",2023,24659,0
+"Ravne na Koroškem",2024,24501,1
+"Ribnica",2009,13503,2
+"Ribnica",2010,13494,1
+"Ribnica",2011,13496,2
+"Ribnica",2012,13483,1
+"Ribnica",2013,13425,0
+"Ribnica",2014,13400,0
+"Ribnica",2015,13387,0
+"Ribnica",2016,13434,0
+"Ribnica",2017,13408,0
+"Ribnica",2018,13441,2
+"Ribnica",2019,13514,0
+"Ribnica",2020,13648,1
+"Ribnica",2021,13662,1
+"Ribnica",2022,13733,1
+"Ribnica",2023,13850,1
+"Ribnica",2024,14009,1
+"Ruše",2009,15020,1
+"Ruše",2010,14932,0
+"Ruše",2011,14942,2
+"Ruše",2012,14939,1
+"Ruše",2013,14812,1
+"Ruše",2014,14797,1
+"Ruše",2015,14772,1
+"Ruše",2016,14680,0
+"Ruše",2017,14602,2
+"Ruše",2018,14552,1
+"Ruše",2019,14491,1
+"Ruše",2020,14563,0
+"Ruše",2021,14564,0
+"Ruše",2022,14542,0
+"Ruše",2023,14560,1
+"Ruše",2024,14573,0
+"Sevnica",2009,18239,1
+"Sevnica",2010,18229,1
+"Sevnica",2011,18160,1
+"Sevnica",2012,18115,0
+"Sevnica",2013,18086,2
+"Sevnica",2014,18109,1
+"Sevnica",2015,18147,0
+"Sevnica",2016,18098,0
+"Sevnica",2017,18104,0
+"Sevnica",2018,18111,1
+"Sevnica",2019,18206,0
+"Sevnica",2020,18365,0
+"Sevnica",2021,18292,2
+"Sevnica",2022,18277,1
+"Sevnica",2023,18339,0
+"Sevnica",2024,18222,0
+"Sežana",2009,24356,4
+"Sežana",2010,24514,5
+"Sežana",2011,24651,3
+"Sežana",2012,24796,4
+"Sežana",2013,24834,6
+"Sežana",2014,24845,2
+"Sežana",2015,24913,1
+"Sežana",2016,25083,4
+"Sežana",2017,25224,3
+"Sežana",2018,25329,5
+"Sežana",2019,25799,3
+"Sežana",2020,26177,3
+"Sežana",2021,26647,3
+"Sežana",2022,26827,2
+"Sežana",2023,27022,1
+"Sežana",2024,27077,1
+"Slovenj Gradec",2009,21477,3
+"Slovenj Gradec",2010,21534,3
+"Slovenj Gradec",2011,21579,4
+"Slovenj Gradec",2012,21497,2
+"Slovenj Gradec",2013,21592,0
+"Slovenj Gradec",2014,21431,1
+"Slovenj Gradec",2015,21338,1
+"Slovenj Gradec",2016,21276,1
+"Slovenj Gradec",2017,21173,2
+"Slovenj Gradec",2018,21133,0
+"Slovenj Gradec",2019,21160,0
+"Slovenj Gradec",2020,21176,1
+"Slovenj Gradec",2021,21224,2
+"Slovenj Gradec",2022,21366,2
+"Slovenj Gradec",2023,21577,1
+"Slovenj Gradec",2024,21635,0
+"Slovenska Bistrica",2009,35151,2
+"Slovenska Bistrica",2010,35421,2
+"Slovenska Bistrica",2011,35642,4
+"Slovenska Bistrica",2012,35843,2
+"Slovenska Bistrica",2013,35695,2
+"Slovenska Bistrica",2014,35801,6
+"Slovenska Bistrica",2015,35925,3
+"Slovenska Bistrica",2016,35997,6
+"Slovenska Bistrica",2017,36013,4
+"Slovenska Bistrica",2018,36077,1
+"Slovenska Bistrica",2019,36304,0
+"Slovenska Bistrica",2020,36547,2
+"Slovenska Bistrica",2021,36604,5
+"Slovenska Bistrica",2022,36839,4
+"Slovenska Bistrica",2023,36799,2
+"Slovenska Bistrica",2024,36792,2
+"Slovenske Konjice",2009,23244,3
+"Slovenske Konjice",2010,23136,0
+"Slovenske Konjice",2011,23222,0
+"Slovenske Konjice",2012,23132,2
+"Slovenske Konjice",2013,23139,1
+"Slovenske Konjice",2014,23139,1
+"Slovenske Konjice",2015,23288,1
+"Slovenske Konjice",2016,23357,1
+"Slovenske Konjice",2017,23450,1
+"Slovenske Konjice",2018,23611,0
+"Slovenske Konjice",2019,23754,3
+"Slovenske Konjice",2020,24024,1
+"Slovenske Konjice",2021,24119,1
+"Slovenske Konjice",2022,24072,5
+"Slovenske Konjice",2023,24221,0
+"Slovenske Konjice",2024,24377,0
+"Tolmin",2009,19097,4
+"Tolmin",2010,19140,1
+"Tolmin",2011,19011,2
+"Tolmin",2012,19048,3
+"Tolmin",2013,18950,2
+"Tolmin",2014,18714,1
+"Tolmin",2015,18609,5
+"Tolmin",2016,18461,3
+"Tolmin",2017,18401,2
+"Tolmin",2018,18257,3
+"Tolmin",2019,18183,9
+"Tolmin",2020,18235,1
+"Tolmin",2021,18234,1
+"Tolmin",2022,18058,0
+"Tolmin",2023,17961,1
+"Tolmin",2024,17828,3
+"Trbovlje",2009,17525,2
+"Trbovlje",2010,17376,2
+"Trbovlje",2011,17134,0
+"Trbovlje",2012,16938,1
+"Trbovlje",2013,16814,0
+"Trbovlje",2014,16562,0
+"Trbovlje",2015,16461,2
+"Trbovlje",2016,16282,1
+"Trbovlje",2017,16149,0
+"Trbovlje",2018,16041,1
+"Trbovlje",2019,16037,0
+"Trbovlje",2020,16014,0
+"Trbovlje",2021,15917,0
+"Trbovlje",2022,15890,0
+"Trbovlje",2023,15993,0
+"Trbovlje",2024,16036,0
+"Trebnje",2009,20331,3
+"Trebnje",2010,20366,2
+"Trebnje",2011,20407,0
+"Trebnje",2012,20481,1
+"Trebnje",2013,20550,1
+"Trebnje",2014,20569,1
+"Trebnje",2015,20683,2
+"Trebnje",2016,20913,2
+"Trebnje",2017,21087,1
+"Trebnje",2018,21409,0
+"Trebnje",2019,21698,1
+"Trebnje",2020,22072,0
+"Trebnje",2021,22167,0
+"Trebnje",2022,22285,2
+"Trebnje",2023,22439,1
+"Trebnje",2024,22498,0
+"Tržič",2009,15386,0
+"Tržič",2010,15302,3
+"Tržič",2011,15196,0
+"Tržič",2012,15174,0
+"Tržič",2013,15086,0
+"Tržič",2014,15016,0
+"Tržič",2015,14932,1
+"Tržič",2016,14839,2
+"Tržič",2017,14804,1
+"Tržič",2018,14784,0
+"Tržič",2019,14884,0
+"Tržič",2020,15003,0
+"Tržič",2021,15031,0
+"Tržič",2022,15021,1
+"Tržič",2023,15092,0
+"Tržič",2024,15140,0
+"Velenje",2009,44944,1
+"Velenje",2010,44925,1
+"Velenje",2011,44745,1
+"Velenje",2012,44840,1
+"Velenje",2013,45074,2
+"Velenje",2014,44873,1
+"Velenje",2015,44674,1
+"Velenje",2016,44728,3
+"Velenje",2017,44757,0
+"Velenje",2018,44896,1
+"Velenje",2019,45512,2
+"Velenje",2020,45799,0
+"Velenje",2021,45613,1
+"Velenje",2022,45775,1
+"Velenje",2023,46190,1
+"Velenje",2024,46376,1
+"Vrhnika",2009,23508,2
+"Vrhnika",2010,23725,1
+"Vrhnika",2011,24035,0
+"Vrhnika",2012,24109,1
+"Vrhnika",2013,24339,1
+"Vrhnika",2014,24448,2
+"Vrhnika",2015,24672,1
+"Vrhnika",2016,24705,3
+"Vrhnika",2017,25062,0
+"Vrhnika",2018,25173,0
+"Vrhnika",2019,25653,2
+"Vrhnika",2020,25922,0
+"Vrhnika",2021,25937,2
+"Vrhnika",2022,26194,0
+"Vrhnika",2023,26563,0
+"Vrhnika",2024,26793,1
+"Zagorje ob Savi",2009,17095,3
+"Zagorje ob Savi",2010,17076,0
+"Zagorje ob Savi",2011,17013,0
+"Zagorje ob Savi",2012,17004,3
+"Zagorje ob Savi",2013,16880,0
+"Zagorje ob Savi",2014,16763,1
+"Zagorje ob Savi",2015,16705,1
+"Zagorje ob Savi",2016,16655,0
+"Zagorje ob Savi",2017,16566,0
+"Zagorje ob Savi",2018,16476,1
+"Zagorje ob Savi",2019,16453,2
+"Zagorje ob Savi",2020,16402,3
+"Zagorje ob Savi",2021,16328,1
+"Zagorje ob Savi",2022,16356,0
+"Zagorje ob Savi",2023,16518,0
+"Zagorje ob Savi",2024,16442,1
+"Črnomelj",2009,18476,1
+"Črnomelj",2010,18568,1
+"Črnomelj",2011,18599,2
+"Črnomelj",2012,18542,1
+"Črnomelj",2013,18487,2
+"Črnomelj",2014,18387,0
+"Črnomelj",2015,18312,2
+"Črnomelj",2016,18197,1
+"Črnomelj",2017,18096,0
+"Črnomelj",2018,18059,1
+"Črnomelj",2019,18145,0
+"Črnomelj",2020,18203,3
+"Črnomelj",2021,18214,0
+"Črnomelj",2022,18063,1
+"Črnomelj",2023,18089,0
+"Črnomelj",2024,18082,1
+"Šentjur pri Celju",2009,19753,0
+"Šentjur pri Celju",2010,19884,1
+"Šentjur pri Celju",2011,19862,2
+"Šentjur pri Celju",2012,19967,1
+"Šentjur pri Celju",2013,19906,3
+"Šentjur pri Celju",2014,19947,3
+"Šentjur pri Celju",2015,20014,1
+"Šentjur pri Celju",2016,19983,2
+"Šentjur pri Celju",2017,20012,0
+"Šentjur pri Celju",2018,19992,1
+"Šentjur pri Celju",2019,20151,7
+"Šentjur pri Celju",2020,20275,1
+"Šentjur pri Celju",2021,20297,2
+"Šentjur pri Celju",2022,20371,1
+"Šentjur pri Celju",2023,20496,0
+"Šentjur pri Celju",2024,20547,0
+"Škofja Loka",2009,41560,10
+"Škofja Loka",2010,41605,2
+"Škofja Loka",2011,41733,3
+"Škofja Loka",2012,41927,1
+"Škofja Loka",2013,41903,6
+"Škofja Loka",2014,41871,1
+"Škofja Loka",2015,41938,0
+"Škofja Loka",2016,41959,3
+"Škofja Loka",2017,41997,1
+"Škofja Loka",2018,42091,0
+"Škofja Loka",2019,42390,4
+"Škofja Loka",2020,42605,4
+"Škofja Loka",2021,42872,1
+"Škofja Loka",2022,43002,4
+"Škofja Loka",2023,43221,4
+"Škofja Loka",2024,43354,4
+"Šmarje pri Jelšah",2009,32244,2
+"Šmarje pri Jelšah",2010,32305,4
+"Šmarje pri Jelšah",2011,32375,3
+"Šmarje pri Jelšah",2012,32379,1
+"Šmarje pri Jelšah",2013,32366,5
+"Šmarje pri Jelšah",2014,32179,1
+"Šmarje pri Jelšah",2015,32133,0
+"Šmarje pri Jelšah",2016,32183,4
+"Šmarje pri Jelšah",2017,32120,2
+"Šmarje pri Jelšah",2018,32194,2
+"Šmarje pri Jelšah",2019,32321,1
+"Šmarje pri Jelšah",2020,32438,0
+"Šmarje pri Jelšah",2021,32896,2
+"Šmarje pri Jelšah",2022,32943,0
+"Šmarje pri Jelšah",2023,33171,1
+"Šmarje pri Jelšah",2024,33242,0
+"Žalec",2009,41191,5
+"Žalec",2010,41625,2
+"Žalec",2011,42071,0
+"Žalec",2012,42241,5
+"Žalec",2013,42139,3
+"Žalec",2014,41980,2
+"Žalec",2015,42166,7
+"Žalec",2016,42235,3
+"Žalec",2017,42354,3
+"Žalec",2018,42359,0
+"Žalec",2019,42637,2
+"Žalec",2020,43007,1
+"Žalec",2021,43129,4
+"Žalec",2022,43412,0
+"Žalec",2023,43737,3
+"Žalec",2024,44080,0
