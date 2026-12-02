@@ -7,8 +7,8 @@ data {
 
 transformed data {
   // distance parameters
-  real d_t = 0.75; // distance tolerance
-  real o = 0.2;    // overshot
+  real d_t = 0.9; // distance tolerance
+  real o = 0.3;   // overshot
 }
 
 parameters {
