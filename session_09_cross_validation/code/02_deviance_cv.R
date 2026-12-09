@@ -28,7 +28,7 @@ design_matrix_train[, 1] <- 1
 design_matrix_test <- design_matrix_train
 
 # set seed
-set.seed(1)
+set.seed(3)
 
 # other terms
 for (i in 2:(m_max + 1)) {
