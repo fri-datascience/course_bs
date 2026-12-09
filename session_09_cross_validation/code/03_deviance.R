@@ -29,7 +29,7 @@ for (i in 2:(m_max + 1)) {
 }
 
 # set seed
-set.seed(1)
+set.seed(3)
 
 # generate data
 y <- rnorm(n, 1 + 1.5 * design_matrix[, 2] - 2.5 * design_matrix[, 3], 1)
