@@ -21,7 +21,11 @@ Cross-validation (CV) is a procedure for estimating the generalization error of 
 
 Exhaustive CV methods split the original dataset (containing $n$ observations) into train and test sets in all possible ways. The most exhaustive and consequently the most computationally intensive and time-consuming is leave-$p$-out cross-validation (LpO CV). In it we use $p$ observations as the test set and the remaining $n - p$ as the train set. We use this split in order to train and test our model. We repeat this process until we exhaust all possible test sets -- all subsets of size $p$ in our whole dataset. This means that we need to repeat the process $n \choose p$ times. As you might imagine, this is more often than not unfeasible.
 
-A more popular exhaustive CV technique is called leave-one-out cross-validation (LOOCV), a variant of LpO CV with $p$ set to 1. In LOOCV we train our model on all observations with the exception of one (the one we leave out). The left-out observation is used for model evaluation. We repeat the process so each observation is left out exactly once; we end up repeating the process $n$ times, once for each observation. If LOOCV is also too complex to execute in practice we have to resort to non-exhaustive CV techniques.
+A more popular exhaustive CV technique is called leave-one-out cross-validation (LOOCV), a variant of LpO CV with $p$ set to 1. In LOOCV we train our model on all observations with the exception of one (the one we leave out). The left-out observation is used for model evaluation. We repeat the process so each observation is left out exactly once; we end up repeating the process $n$ times, once for each observation.
+
+In practice, the "one" that we leave out is often not a single observation but a whole group of observations; this variant is called leave-one-group-out cross-validation (LOGO CV). The group can be one dataset from a collection of datasets (e.g., one study, one hospital or one experiment), or all observations that share a certain characteristic (e.g., the same region or the same age group). In each repetition we train the model on all groups but one and evaluate it on the group that we left out; we repeat the process once for each group. This is the right choice when we are interested in how well our model generalizes to groups that it has never seen before (a new hospital, a new region), and not only to new observations from groups that it already knows. It is also the safer choice when observations inside a group are similar to each other: if we leave out only a single observation, the model can still learn about it from the other members of its group, so the results will be too optimistic.
+
+If LOOCV is also too complex to execute in practice we have to resort to non-exhaustive CV techniques.
 
 Non-exhaustive CV techniques do not split the original dataset in all possible ways. Since they execute training and testing on only a subset of all possible combinations, they are only an approximation of LpO CV. The first non-exhaustive method we will get to know is called $k$-fold cross-validation. Here, we first randomly partition our dataset into $k$ subsets; one of these subsets is then used as the test set and the union of the others as the train set. We repeat this validation $k$ times so each of the $k$ subsets is picked as the test set once. If $k = 3$ we are performing 3-fold CV, meaning that we will validate our model three times, once for each of the three random subsets. If $k = n$ we are performing LOOCV.
 
@@ -40,6 +44,8 @@ The nested CV approach uses a constant size of the test set and increases the tr
 ```{r echo=FALSE, out.width="75%", fig.alt="Diagram of time-series CV splits over Jan to Jun: holdout (train Jan-May, test Jun), walk-forward (3 splits, sliding 3-month train window) and nested (5 splits, growing train set), each testing the month after training."}
 knitr::include_graphics("./figs/time_cv.png", dpi = NA)
 ```
+
+We have to be extra careful when we need three sets (the train set, the validation set and the test set), for example for hyper-parameter tuning. If we simply split our six months of data in time order, we train on January to April, validate on May and test on June. The problem is that this leaves a gap between the train set and the test set: the model that we evaluate on June was trained on data that ends in April, so it has never seen May, the newest data that is available at the point of prediction. In practice, we would never make predictions with such an outdated model, so the test results will be too pessimistic. The solution is a two-stage process. In the first stage, we tune the hyper-parameters by training on January to April and validating on May. In the second stage, we fix the hyper-parameters to the values that we found in the first stage, train the model again on January to May, and test it on June. This way, the model is in both stages evaluated on the month that immediately follows its training data.
 
 ### Example
 
@@ -145,11 +151,31 @@ ggplot(data = df, aes(x = q, y = d_kl)) +
   ylab("K-L divergence")
 ```
 
-The problem in practice is that we usually do not know the truth $p$; we only have the model $q$. It turns out that, for model comparison, we do not need the truth part in the $D_{KL}$ since it is in its essence merely an additive term. We can get a relative difference from the truth without knowing the truth. In other words, we do not know what the truth is, but we do know how far away from it we are with a particular model. Note that divergence is used for quantifying the difference between two distributions; on the other hand, deviance measures the goodness of a model's fit to data, and this is what we are looking for here. What comes in handy for us Bayesians is the fact that we can estimate deviance with log-score (sum of log likelihoods of each observation):
+The problem in practice is that we usually do not know the truth $p$; we only have the model $q$. It turns out that, for model comparison, we do not need to know it. To see why, let us split $D_{KL}$ into two parts:
 
-$$\text{LS} = -2 \sum_{i=1}^n log(p(y_i \; | \; \theta)).$$
+$$D_{KL}(p, q) = \sum_{i=1}^n p_i \; log(p_i) - \sum_{i=1}^n p_i \; log(q_i) = -H(p) - E_p[log(q)].$$
 
-Note here that, due to historical reasons, to get deviance we usually multiply the log-score by -2. In the following example we will use log-score to evaluate various models. To gain some additional insight into evaluation methods, we will use a toy (simulated) dataset. As we know by now, toy datasets are great since we know what the data generating process is. In our case we will use:
+The first part is the (negative) entropy of the truth. It does not depend on the model, so it is the same for every model we might consider. When we compare two models, $q_1$ and $q_2$, it cancels out:
+
+$$D_{KL}(p, q_1) - D_{KL}(p, q_2) = E_p[log(q_2)] - E_p[log(q_1)].$$
+
+So we cannot tell how far a particular model is from the truth, but we can tell which of the two models is closer to it and by how much. All we need for this is the second part, $E_p[log(q)]$ -- the average log-probability that the model assigns to events generated by the truth. The higher it is, the lower the divergence.
+
+This is still an average over the truth $p$, which we do not know. This is where the data come in: our observations $y_1, \dots, y_n$ were generated by the truth, so they are samples from $p$. Just like we approximate expectations over the posterior with averages over posterior samples, we can approximate the average over $p$ with an average over the observations (note that the sum now goes over observations and not over possible events):
+
+$$E_p[log(q)] \approx \frac{1}{n} \sum_{i=1}^n log(q(y_i)).$$
+
+In our models, the probability (or density) that the model assigns to an observation $y_i$ is the likelihood $p(y_i \; | \; \theta)$, so this is what takes the role of $q(y_i)$ (be careful, the $p$ in the likelihood is the standard notation for a probability density and has nothing to do with the truth $p$ from above). The sum of log-likelihoods of the observations is called the log-score:
+
+$$\text{LS} = \sum_{i=1}^n log(p(y_i \; | \; \theta)).$$
+
+For us Bayesians the log-score comes practically for free and, as we have just seen, it is an estimate of the only part of $D_{KL}$ that matters for model comparison. A higher log-score means a better model. In practice, we usually report it on the deviance scale, where deviance ($D$) is the log-score multiplied by -2:
+
+$$D = -2 \; \text{LS} = -2 \sum_{i=1}^n log(p(y_i \; | \; \theta)).$$
+
+The -2 is there due to historical reasons. Because of the minus sign, lower deviance means a better model, just like with $D_{KL}$. Do not confuse the two terms though. Divergence is the distance between two distributions and to calculate it we would need to know the truth. Deviance measures the goodness of a model's fit to data and we can calculate it from the model and the data alone. The two are connected: if we put the above together we get $D \approx 2n \; D_{KL}(p, q) + c$, where the constant $c = 2n \; H(p)$ is the same for all models. So the difference in deviance between two models is an estimate of the difference in their divergence from the truth.
+
+There is one catch: the approximation is only honest if the observations were not used for fitting the model. If we calculate the deviance on the same data that we used for fitting (in-sample), the model will look closer to the truth than it really is. In the following example we will use deviance to evaluate various models. To gain some additional insight into evaluation methods, we will use a toy (simulated) dataset. As we know by now, toy datasets are great since we know what the data generating process is. In our case we will use:
 
 $$y \; | \; x_1, x_2 \sim N(1 + 1.5x_1 - 2.5x_2, 1).$$
 
@@ -179,11 +205,11 @@ Findings of this toy example will play an important role in the cross-validation
 
 Akaike information criterion (AIC) is the simplest estimator of the out-of-sample deviance. To estimate out-of-sample deviance from in-sample deviance, we need to take into account the trends uncovered by our toy example. AIC does this in a very simple way:
 
-$$\text{AIC} = D_{is} + 2p = \text{LS} + 2p,$$
-where $D_{is}$ is the in-sample deviance which we estimate with log-score ($\text{LS}$) and $p$ is the number of the model's parameters. So AIC approximates out-of-sample deviance by calculating the in-sample deviance and penalizing it for the number of parameters. It is very simple to understand and calculate but it has several constraints:
+$$\text{AIC} = D_{is} + 2k = -2 \; \text{LS}_{is} + 2k,$$
+where $D_{is}$ is the in-sample deviance, which we get from the in-sample log-score ($\text{LS}_{is}$), and $k$ is the number of the model's parameters. So AIC approximates out-of-sample deviance by calculating the in-sample deviance and penalizing it for the number of parameters. It is very simple to understand and calculate but it has several constraints:
 
 * priors have to be flat or overwhelmed by the data,
-* the sample size ($n$) has to be much greater than the number of parameters ($p$),
+* the sample size ($n$) has to be much greater than the number of parameters ($k$),
 * the posterior distribution has to be approximately multivariate Gaussian.
 
 As you see, this is not a truly Bayesian approach, but nevertheless gives good results if the above conditions are met. In the figure below we used AIC (mean and 90% HDI) to compare our models from the toy example.
