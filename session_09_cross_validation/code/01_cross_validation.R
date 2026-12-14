@@ -6,6 +6,7 @@ library(bayesplot)
 library(posterior)
 library(tidyverse)
 library(mcmcse)
+library(HDInterval)
 
 # data wrangling ---------------------------------------------------------------
 # load the data
@@ -116,7 +117,7 @@ for (p in 0:max_order) {
     for (j in years_s) {
       # 0 shifted temperature
       x <- betas[i, 1]
-      for (k in 2:p + 1) {
+      for (k in seq_len(p) + 1) {
         x <- c(x, j^(k - 1) * betas[i, k])
       }
       temperature_0 <- sum(x)

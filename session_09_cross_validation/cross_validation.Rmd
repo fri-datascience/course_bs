@@ -53,7 +53,7 @@ We will use cross-validation to try and find a good regression model for predict
 
 $$y \; | \; p, x, \beta, \sigma \sim N(\sum_{i=0}^{p}{\beta_i x^i}, \sigma),$$
 
-$$\beta_2, \beta_3, \ldots, \beta_{p} \sim Cauchy(0, 1).$$
+$$\beta_1, \beta_2, \ldots, \beta_{p} \sim Cauchy(0, 2.5).$$
 
 Above, $y$ represents our dependent variable (average yearly temperature in °C), $x$ our independent variable (years) and $p$ the order of our polynomial regression. We set $p$ to 4; thus our simplest model is a traditional normal model:
 
@@ -65,7 +65,7 @@ $$y \; | \; x, \beta \sim N(\beta_0 + \beta_1 x^1 + \beta_2 x^2 + \beta_3 x^3 + 
 
 Source code for this experiment can be found in `./code/01_cross_validation.R`. The figure below visualizes how our models of varying complexity (numbers above graphs denote the order of the used polynomial) fit the underlying data.
 
-```{r echo=FALSE, fig.alt="Five scatter plots of temperature by year, one per polynomial order 0 to 4, with posterior curves: order 0 is flat above most points, 1 rises, 2 is nearly flat, 3 and 4 shoot up after about 1980, overshooting the data."}
+```{r echo=FALSE, fig.alt="Five scatter plots of temperature by year, one per polynomial order 0 to 4, with posterior curves: order 0 is flat, 1 and 2 rise slowly and stay below most points after 1995, 3 and 4 shoot up after about 1980, 4 far above the data."}
 knitr::include_graphics("./figs/cross_validation_posterior.png", dpi = NA)
 ```
 
@@ -77,7 +77,7 @@ $$\text{MSE} = \frac{1}{n} \sum_{i=1}^n (y_i - y'_i)^2,$$
 
 where $n$ is the size of the dataset, equal to the size of the test set when evaluating how good the model is for predicting new values (out-of-sample evaluation) or the size of the train set when evaluating how well the model fits the training data (in-sample evaluation). $y_i$ denotes an actual observation and $y'_i$ the predicted value for that observation. We first checked how our models fit the training data; this is visualized in the figure below.
 
-```{r echo=FALSE, fig.alt="Horizontal violin plots of in-sample MSE for polynomial orders 0 to 4, each with a point and interval; MSE generally falls as the order grows, from just under 0.60 for order 0 to about 0.50 for order 4."}
+```{r echo=FALSE, fig.alt="Horizontal violin plots of in-sample MSE for polynomial orders 0 to 4, each with a point and interval; MSE generally falls as the order grows, from about 0.32 for order 0 to about 0.27 for order 4."}
 knitr::include_graphics("./figs/in_sample_mse.png", dpi = NA)
 ```
 
@@ -89,13 +89,13 @@ knitr::include_graphics("./figs/out_of_sample_mse.png", dpi = NA)
 
 Indeed, it seems like the 4^th^ order polynomial regression overfits: as you can see, its out-of-sample error is higher than that of the 3^rd^ order polynomial regression. In our case, 3^rd^ order polynomial regression seems to be the best model. The table below confirms this finding.
 
-| $p$ | Mean MSE        | HDI5%  | HDI95% |
-|-----|-----------------|--------|--------|
-| 0   | 3.89 $\pm$ 0.01 | 2.81   | 5.08   |
-| 1   | 2.50 $\pm$ 0.01 | 1.52   | 3.65   |
-| 2   | 2.61 $\pm$ 0.02 | 1.22   | 4.51   |
-| 3   | 1.48 $\pm$ 0.02 | 0.67   | 3.16   |
-| 4   | 7.47 $\pm$ 0.17 | 1.00   | 20.5   |
+| $p$ | Mean MSE          | HDI5%  | HDI95% |
+|-----|-------------------|--------|--------|
+| 0   | 1.793 $\pm$ 0.002 | 1.56   | 2.02   |
+| 1   | 1.040 $\pm$ 0.005 | 0.68   | 1.40   |
+| 2   | 1.07 $\pm$ 0.01   | 0.34   | 1.73   |
+| 3   | 0.61 $\pm$ 0.01   | 0.23   | 1.26   |
+| 4   | 5.90 $\pm$ 0.12   | 0.23   | 12.5   |
 
 ## Approximating cross-validation
 
