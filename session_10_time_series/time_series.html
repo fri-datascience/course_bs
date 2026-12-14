@@ -361,11 +361,12 @@ stop somewhere.</p>
 </div>
 <div id="the-moving-average-model-ma" class="section level3">
 <h3>The moving average model (MA)</h3>
-<p>MA specifies that the output variable depends linearly on the current
-and various past values of a stochastic term. It accounts for very
-short-run autocorrelation, and is as such not suitable for time-series
-where ACF is high for large values of lag. We can formally define the
-MA(<span class="math inline">\(q\)</span>) model as:</p>
+<p>Despite the name, this is not the rolling mean of the last <span class="math inline">\(n\)</span> observations; MA models average past
+<em>errors</em>, not past <em>values</em>. MA specifies that the output
+variable depends linearly on the current and various past values of a
+stochastic term. It accounts for very short-run autocorrelation, and is
+as such not suitable for time-series where ACF is high for large values
+of lag. We can formally define the MA(<span class="math inline">\(q\)</span>) model as:</p>
 <p><span class="math display">\[y_t \; | \; t, q, \mu, \theta, \sigma
 \sim N(\mu + \sum_{i=1}^q \theta_i \epsilon_{t-i}, \sigma),\]</span></p>
 <p><span class="math display">\[\epsilon_1 = y_1 - \mu,\]</span></p>
@@ -380,10 +381,12 @@ take a look at the MA(1) model:</p>
 <p><span class="math display">\[y_t \; | \; t, q, \mu, \theta, \sigma
 \sim N(\mu + \theta \epsilon_{t-1}, \sigma).\]</span></p>
 <p>With MA we are modelling the time-series with its average (<span class="math inline">\(\mu\)</span>) and errors. In the error modelling
-part, <span class="math inline">\(y_{t-1} - \mu\)</span> represents the
-error in the previous time step, while <span class="math inline">\(\theta_1\)</span> is the error coefficient that
-determines how previous errors influence the error at the current point
-in time.</p>
+part, <span class="math inline">\(\epsilon_{t-1}\)</span> represents the
+error in the previous time step (the difference between the observed
+value <span class="math inline">\(y_{t-1}\)</span> and the model’s
+prediction for it), while <span class="math inline">\(\theta_1\)</span>
+is the error coefficient that determines how previous errors influence
+the error at the current point in time.</p>
 <p>To better understand how the model works let us apply it to an
 illustrative example. Each week the professor wants to bring a cookie
 for each student at the lectures. The professor wants to bring exactly

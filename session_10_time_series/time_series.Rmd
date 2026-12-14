@@ -156,7 +156,7 @@ Another upgrade to the AR model is called VAR (multivariate autoregressive model
 
 ### The moving average model (MA)
 
-MA specifies that the output variable depends linearly on the current and various past values of a stochastic term. It accounts for very short-run autocorrelation, and is as such not suitable for time-series where ACF is high for large values of lag. We can formally define the MA($q$) model as:
+Despite the name, this is not the rolling mean of the last $n$ observations; MA models average past *errors*, not past *values*. MA specifies that the output variable depends linearly on the current and various past values of a stochastic term. It accounts for very short-run autocorrelation, and is as such not suitable for time-series where ACF is high for large values of lag. We can formally define the MA($q$) model as:
 
 $$y_t \; | \; t, q, \mu, \theta, \sigma \sim N(\mu + \sum_{i=1}^q \theta_i \epsilon_{t-i}, \sigma),$$
 
@@ -171,7 +171,7 @@ Above, $\mu$ denotes the mean of the series, $\theta_i$ are the model's paramete
 
 $$y_t \; | \; t, q, \mu, \theta, \sigma \sim N(\mu + \theta \epsilon_{t-1}, \sigma).$$
 
-With MA we are modelling the time-series with its average ($\mu$) and errors. In the error modelling part, $y_{t-1} - \mu$ represents the error in the previous time step, while $\theta_1$ is the error coefficient that determines how previous errors influence the error at the current point in time.
+With MA we are modelling the time-series with its average ($\mu$) and errors. In the error modelling part, $\epsilon_{t-1}$ represents the error in the previous time step (the difference between the observed value $y_{t-1}$ and the model's prediction for it), while $\theta_1$ is the error coefficient that determines how previous errors influence the error at the current point in time.
 
 To better understand how the model works let us apply it to an illustrative example. Each week the professor wants to bring a cookie for each student at the lectures. The professor wants to bring exactly the right number of cookies each week and will use the MA(1) model to calculate the number of cookies for next week. The average number of students at lectures is 15 ($\mu = 15$), the professor will give the weight of 0.5 to the previous error ($\theta = 0.5$), thus the professor's model becomes:
 
