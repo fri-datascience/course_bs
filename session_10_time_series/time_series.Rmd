@@ -90,6 +90,13 @@ $$s_t = \sum_{i=1}^k \left( \beta_{cos,i} \cos(\omega_i t) + \beta_{sin,i} \sin(
 
 Above, the seasonality component is now a sum of multiple sub-components, each of them has its own period (defined through $\omega_i$) and its own beta coefficients. The simple model implemented in Stan can be found in the *harmonic_basic.stan* model file, while the upgraded model is implemented in the *harmonic.stan* file, you can find both in the official repository for this course.
 
+Note that time-series models do not necessarily need the normal distribution. Just like in generalized linear models (GLMs), we can pick a distribution that suits our data and connect it to the rest of the model with a link function. For example, if our time-series consists of counts (e.g., the monthly number of traffic accidents), we can easily turn harmonic regression into a Poisson model. We use the log link, so the harmonic equation goes into the exponent:
+
+$$y_t \; | \; t, \alpha, \beta, \beta_{cos}, \beta_{sin}, \omega \sim \text{Poisson}(\lambda_t),$$
+$$\log \lambda_t = t_t + s_t \quad \Longleftrightarrow \quad \lambda_t = e^{t_t + s_t}.$$
+
+The trend $t_t$ and the seasonality $s_t$ are the same as before, while the exponent ensures that the rate $\lambda_t$ is always positive. Since $e^{t_t + s_t} = e^{t_t} \cdot e^{s_t}$, the two components are now multiplied instead of summed: seasonality increases or decreases the expected count by a certain percentage, not by a fixed amount. There is also no $\sigma$, as the variance of the Poisson distribution equals its mean.
+
 Sometimes we do not know exactly what the period of seasonality in our time-series is. We can investigate the frequencies using traditional signal analysis techniques, such as FFT (fast Fourier transform) and the power spectrum plot. The power spectrum plot shows us which frequencies are dominant in our time-series and we can use this information to calculate the value of $M$. The power spectrum plot below is calculated on the average monthly temperature data in Slovenia.
 
 ```{r echo=FALSE, fig.alt="Power spectrum of monthly Slovenian temperatures as bars of power P against frequency f from 0 to 0.2; a single spike near 0.083, the yearly 1/12 frequency, reaches almost 100 while all other frequencies are near zero."}

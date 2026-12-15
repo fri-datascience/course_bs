@@ -225,6 +225,25 @@ The simple model implemented in Stan can be found in the
 <em>harmonic_basic.stan</em> model file, while the upgraded model is
 implemented in the <em>harmonic.stan</em> file, you can find both in the
 official repository for this course.</p>
+<p>Note that time-series models do not necessarily need the normal
+distribution. Just like in generalized linear models (GLMs), we can pick
+a distribution that suits our data and connect it to the rest of the
+model with a link function. For example, if our time-series consists of
+counts (e.g., the monthly number of traffic accidents), we can easily
+turn harmonic regression into a Poisson model. We use the log link, so
+the harmonic equation goes into the exponent:</p>
+<p><span class="math display">\[y_t \; | \; t, \alpha, \beta,
+\beta_{cos}, \beta_{sin}, \omega \sim
+\text{Poisson}(\lambda_t),\]</span> <span class="math display">\[\log
+\lambda_t = t_t + s_t \quad \Longleftrightarrow \quad \lambda_t = e^{t_t
++ s_t}.\]</span></p>
+<p>The trend <span class="math inline">\(t_t\)</span> and the
+seasonality <span class="math inline">\(s_t\)</span> are the same as
+before, while the exponent ensures that the rate <span class="math inline">\(\lambda_t\)</span> is always positive. Since <span class="math inline">\(e^{t_t + s_t} = e^{t_t} \cdot e^{s_t}\)</span>,
+the two components are now multiplied instead of summed: seasonality
+increases or decreases the expected count by a certain percentage, not
+by a fixed amount. There is also no <span class="math inline">\(\sigma\)</span>, as the variance of the Poisson
+distribution equals its mean.</p>
 <p>Sometimes we do not know exactly what the period of seasonality in
 our time-series is. We can investigate the frequencies using traditional
 signal analysis techniques, such as FFT (fast Fourier transform) and the
