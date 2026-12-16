@@ -73,13 +73,13 @@ for (i in seq_len(nrow(df_ss))) {
 
   # model
   for (j in (q + 1):n_t) {
-    s[j] <- mu + sum(thetas * epsilons[(j - q):(j - 1)])
+    s[j] <- mu + sum(thetas * epsilons[(j - 1):(j - q)])
   }
 
   # forecast
   for (j in (n_t + 1):(n_t + n_f)) {
     # spending
-    s[j] <- mu + sum(thetas * epsilons[(j - q):(j - 1)])
+    s[j] <- mu + sum(thetas * epsilons[(j - 1):(j - q)])
 
     # assume no error (prediction == truth)
     epsilons[j] <- 0
@@ -113,4 +113,5 @@ ggplot(data = df_plot, aes(x = Month, y = Spending)) +
     linewidth = 1,
     color = "grey75"
   ) +
+  labs(x = "Month", y = "Spending") +
   theme_minimal()

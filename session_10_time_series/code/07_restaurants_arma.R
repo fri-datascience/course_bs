@@ -65,7 +65,7 @@ df_plot <- data.frame(
 )
 
 # add predictions
-df_ss <- df_s[sample(seq_len(nrow(df)), 20, rep = FALSE), ]
+df_ss <- df_s[sample(seq_len(nrow(df_s)), 20, rep = FALSE), ]
 
 # forecast n_f months
 n_f <- 12
@@ -91,10 +91,10 @@ for (i in seq_len(nrow(df_ss))) {
   # forecast next n_f points
   for (j in (n_t + 1):(n_t + n_f)) {
     # ar
-    ar <- sum(betas * s[(j - p):(j - 1)])
+    ar <- sum(betas * s[(j - 1):(j - p)])
 
     # ma
-    ma <- sum(thetas * epsilons[(j - q):(j - 1)])
+    ma <- sum(thetas * epsilons[(j - 1):(j - q)])
 
     # store
     s[j] <- mu + ar + ma
@@ -134,4 +134,5 @@ ggplot(data = df_plot, aes(x = Month, y = Spending)) +
     linewidth = 1,
     color = "grey75"
   ) +
+  labs(x = "Month", y = "Spending") +
   theme_minimal()

@@ -71,12 +71,12 @@ for (i in seq_len(nrow(df_ss))) {
 
   # model
   for (j in (p + 1):n_t) {
-    s[j] <- alpha + sum(betas * df$spending[(j - p):(j - 1)])
+    s[j] <- alpha + sum(betas * df$spending[(j - 1):(j - p)])
   }
 
   # forecast
   for (j in (n_t + 1):(n_t + n_f)) {
-    s[j] <- alpha + sum(betas * s[(j - p):(j - 1)])
+    s[j] <- alpha + sum(betas * s[(j - 1):(j - p)])
   }
 
   df_plot <- df_plot |>
@@ -107,6 +107,7 @@ ggplot(data = df_plot, aes(x = Month, y = Spending)) +
     linewidth = 1,
     color = "grey75"
   ) +
+  labs(x = "Month", y = "Spending") +
   theme_minimal()
 
 ggsave(
