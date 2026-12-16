@@ -124,7 +124,7 @@ df_plot_forecast <- df_forecast |>
 df_plot <- df_plot |> add_row(df_plot_forecast)
 
 # plot
-ggplot(data = df_plot, aes(x = Month, y = Spending), group = ix) +
+ggplot(data = df_plot, aes(x = Month, y = Spending)) +
   geom_line(data = df, aes(x = month, y = spending), color = "skyblue") +
   geom_line() +
   geom_ribbon(aes(ymin = hdi5, ymax = hdi95), alpha = 0.25) +
