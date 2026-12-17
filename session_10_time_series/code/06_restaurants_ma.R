@@ -15,7 +15,7 @@ df <- df |> filter(month > (nrow(df) - 120))
 # reindex months
 df$month <- seq_len(nrow(df))
 
-# ar ---------------------------------------------------------------------------
+# ma ---------------------------------------------------------------------------
 model <- cmdstan_model("./session_10_time_series/models/ma.stan")
 
 # use acf to get the p parameter
